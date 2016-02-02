@@ -17,6 +17,8 @@ sequence[List] {
 }
 ```
 
+***
+
 ```scala
 val x: List[Int] = Nil
 val y: List[Int] = Nil
@@ -37,6 +39,8 @@ sequence[List] {
     else ifFalse
   } else ifFalse
 ```
+
+***
 
 ```scala
 val x: List[Int] = Nil
@@ -59,6 +63,8 @@ sequence[List] {
     else ifFalse
   }
 ```
+
+***
 
 If with awaits in body (wrap each part of the body in another `sequence` and
 await the result):
